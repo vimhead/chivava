@@ -19,11 +19,10 @@ in licenses/code-projects.txt and printed by chivava licenses.
 
 THEMES
 
-Bundled themes are adapted from pi-yappi-themes,
-commit b257e959ed2b2dab8c536aa1a8f19c0cbb90bd47.
-The MIT license and upstream palette credits are retained in
-licenses/pi-yappi-themes.txt and licenses/pi-yappi-themes-notice.md.
-The custom theme example uses the Nord palette from that collection.
+Bundled themes are adapted from an MIT-licensed Pi theme collection
+(commit b257e959ed2b2dab8c536aa1a8f19c0cbb90bd47).
+See licenses/themes.txt and licenses/theme-sources.md for the license
+and upstream palette credits. The custom theme example uses Nord.
 
 SYNTAX HIGHLIGHTING
 

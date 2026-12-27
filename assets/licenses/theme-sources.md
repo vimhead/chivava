@@ -4,7 +4,7 @@ This package curates theme JSON files from MIT-licensed Pi theme packages, upstr
 
 Sources:
 
-- Catppuccin: local `pi-catppuccin`, based on the official Catppuccin palette.
+- Catppuccin: adapted from the official Catppuccin palette — https://github.com/catppuccin/catppuccin
 - Everforest: `pi-everforest` — https://github.com/angribot/pi-everforest
 - Flexoki: `pi-theme-flexoki` — https://github.com/markacianfrani/pi-theme-flexoki
 - Gruvbox: `@smoose/pi-themes` — https://github.com/smoosex/pi-themes
